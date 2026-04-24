@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#0a0a0f">
+    <title>AYONZ | NEXURA MANGA & ANIME</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader" class="preloader-wrapper">
+    <div class="preloader">
+        <div class="crack"></div>
+        <div class="crack crack2"></div>
+        <div class="crack crack3"></div>
+        <div class="crack crack4"></div>
+        <div class="crack crack5"></div>
+    </div>
+    <p class="preloader-text">LOADING VOID ENGINE...</p>
+</div>
+
+<!-- MAIN APP -->
+<div id="app" style="display: none;">
+
+    <!-- HERO / HEADER -->
+    <div class="hero-section">
+        <div class="grid-bg"></div>
+        <div class="hero-content">
+            <h1 class="hero-title glow-text">AYONZ<span class="nexura-badge">NEXURA</span></h1>
+            <p class="hero-sub">INFINITE MANGA · ZERO LIMIT ANIME · SUB INDO</p>
+            
+            <!-- SEARCH BAR - CUSTOM CSS FROM TUAN -->
+            <div id="poda" style="margin-top: 2rem;">
+                <div id="main">
+                    <div id="input-mask"></div>
+                    <div id="pink-mask"></div>
+                    <div class="white"></div>
+                    <div class="border"></div>
+                    <div class="darkBorderBg"></div>
+                    <div class="glow"></div>
+                    <input placeholder="Cari manga / anime..." id="searchInput" class="input" type="text">
+                    <div id="filter-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 12H18M4 6H20M8 18H16" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="6" cy="12" r="2" fill="#cf30aa" stroke="white" stroke-width="1.5"/>
+                            <circle cx="18" cy="6" r="2" fill="#402fb5" stroke="white" stroke-width="1.5"/>
+                            <circle cx="14" cy="18" r="2" fill="#a099d8" stroke="white" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <div class="filterBorder"></div>
+                    <div id="search-icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"/>
+                            <path d="M21 21L17 17"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVIGATION TABS -->
+    <div class="nav-tabs">
+        <button class="tab-btn active" data-tab="manga"><i class="fas fa-book-open"></i> MANGA</button>
+        <button class="tab-btn" data-tab="anime"><i class="fas fa-tv"></i> ANIME</button>
+        <button class="tab-btn" data-tab="feedback"><i class="fas fa-comment-dots"></i> Saran & Kritik</button>
+    </div>
+
+    <!-- MANGA SECTION -->
+    <div id="mangaTab" class="tab-content active">
+        <div class="section-header">
+            <h2><i class="fas fa-dragon"></i> TRENDING MANGA</h2>
+            <div class="filter-chip-container" id="mangaGenres"></div>
+        </div>
+        <div id="mangaGrid" class="card-grid">
+            <!-- dynamic manga cards -->
+        </div>
+        <div class="pagination-container" id="mangaPagination"></div>
+    </div>
+
+    <!-- ANIME SECTION -->
+    <div id="animeTab" class="tab-content">
+        <div class="section-header">
+            <h2><i class="fas fa-play-circle"></i> ONGOING ANIME</h2>
+            <div class="filter-chip-container" id="animeGenres"></div>
+        </div>
+        <div id="animeGrid" class="card-grid">
+            <!-- dynamic anime cards -->
+        </div>
+        <div class="pagination-container" id="animePagination"></div>
+    </div>
+
+    <!-- FEEDBACK / SOCIAL SECTION -->
+    <div id="feedbackTab" class="tab-content">
+        <div class="glass-panel feedback-panel">
+            <h3><i class="fas fa-pen-fancy"></i> BERIKAN SARAN & KRITIK</h3>
+            <p class="feedback-desc">Masukanmu membangun AYONZ menjadi lebih baik. Tim NEXURA membaca setiap pesan.</p>
+            
+            <!-- UI WHATSAPP / EMAIL CHANNEL (CSS dari Tuan) -->
+            <div class="relative social-box">
+                <div class="absolute inset-0 bg-black/20 backdrop-blur-xl rounded-2xl border border-white/10 shadow-2xl"></div>
+                <div class="relative flex items-end gap-x-2 p-2">
+                    <!-- GitHub -->
+                    <div class="social-icon" data-link="https://github.com/md-y/mangadex-full-api">
+                        <div style="clip-path: url(#squircleClip)" class="w-14 h-14 bg-gradient-to-br from-gray-700 to-gray-900 rounded-xl flex items-center justify-center shadow-lg border border-gray-600/50 cursor-pointer transition-all duration-300 hover:scale-110 hover:-translate-y-2">
+                            <svg viewBox="0 0 24 24" fill="currentColor" class="h-8 w-8 text-white">
+                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <!-- LinkedIn / Email etc bisa ditambah -->
+                </div>
+            </div>
+
+            <div class="contact-info-grid">
+                <a href="mailto:ayonsoulfounder@gmail.com" class="contact-card">
+                    <i class="fas fa-envelope fa-2x"></i>
+                    <span>ayonsoulfounder@gmail.com</span>
+                </a>
+                <a href="https://wa.me/62811168765" target="_blank" class="contact-card">
+                    <i class="fab fa-whatsapp fa-2x"></i>
+                    <span>+62 811-1687-65</span>
+                </a>
+                <a href="https://whatsapp.com/channel/0029Vb6Wf2oCcW4ok7Cn9r44" target="_blank" class="contact-card wa-channel">
+                    <i class="fab fa-whatsapp fa-2x"></i>
+                    <span>JOIN CHANNEL WA →</span>
+                </a>
+            </div>
+
+            <div class="critic-form">
+                <textarea placeholder="Tulis saran / kritikmu disini..." rows="4"></textarea>
+                <button class="cta" id="sendFeedbackBtn"><span class="span">KIRIM</span><div class="second"><svg class="three" width="20px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path class="one" d="M512 256L256 0v160L0 160v192l256 0v160L512 256z" fill="currentColor"/></svg></div></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER COPYRIGHT -->
+    <footer class="cyber-footer">
+        <p>© 2025 AYONZ NEXURA · ALL APIS INTEGRATED · POWERED BY VOID ENGINE</p>
+        <p class="small">MANGA: MangaDex, Komikku, MangaHook, MangaAPI, Komiku | ANIME: Jikan, Weebs_Scraper, SankavoLLerei, Hianime, AnimePixels, Kuroji, RyukoAPI, Bokunime | UNLIMITED SOURCES</p>
+    </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+                              </html>
